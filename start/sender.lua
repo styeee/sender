@@ -1,0 +1,7 @@
+n=node("127.0.0.1","127.0.0.2",11111,1024)
+g=gen_file("task.txt")
+s=sender(n,-10,g)
+res=meas(-10)
+s:send(res)
+res:save("in.txt")
+print("done!")

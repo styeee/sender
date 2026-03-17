@@ -1,0 +1,6 @@
+n=node("127.0.0.2","127.0.0.1",11111,1024)
+s=receiver(n,-10)
+res=meas(-10)
+s:recv(res)
+res:save("out.txt")
+print("done!")
